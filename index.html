@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento Web & Marketing Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&family=Playwrite+DK+Loopet:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <h2 class="logo">CR8systems</h2>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#pricing">Preços</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero-background">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Desenvolvimento Web & Marketing Digital</h1>
+                <p>Transformamos ideias em soluções digitais eficazes. Desenvolvimento de sites, tráfego
+                    pago e presença digital.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Ver Portfólio</a>
+                    <a href="#contact" class="btn btn-secondary">Entre em Contato</a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Desenvolvimento de Sites</h3>
+                    <p>Criação de sites responsivos e modernos, desde páginas simples até sistemas complexos com banco
+                        de dados.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Criação de Emails e Domínios</h3>
+                    <p>Configuração profissional de emails corporativos e registro de domínios para sua empresa.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Hospedagem de Sites</h3>
+                    <p>Serviços de hospedagem confiável e segura para manter seu site sempre online.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Tráfego Meta</h3>
+                    <p>Gestão de campanhas no Instagram e Facebook para aumentar sua visibilidade e vendas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3>Tráfego Google</h3>
+                    <p>Campanhas no Google Ads para atrair clientes qualificados para seu negócio.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Cadastro no Google</h3>
+                    <p>Cadastro e otimização do seu negócio no Google Meu Negócio para aparecer nas buscas locais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfólio</h2>
+            <p class="section-subtitle">Conheça alguns dos projetos que desenvolvemos</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" onclick="openSite('https://acslservicos.com.br')">
+                    <div class="portfolio-image">
+                        <img src="ac.png" alt="ACSL Serviços">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                            <p>Visitar Site</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>ACSL Serviços</h3>
+                        <p>Site corporativo completo</p>
+                        <span class="portfolio-url">acslservicos.com.br</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openSite('https://moveisbelari.com.br')">
+                    <div class="portfolio-image">
+                        <img src="movei.png" alt="Móveis Belari">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                            <p>Visitar Site</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Móveis Belari</h3>
+                        <p>E-commerce de móveis</p>
+                        <span class="portfolio-url">moveisbelari.com.br</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openSite('https://finalit.ct.ws')">
+                    <div class="portfolio-image">
+                        <img src="hote.png" alt="Hotel">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                            <p>Visitar Site</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Hotel</h3>
+                        <p>Hotel ficticio</p>
+                        <span class="portfolio-url">finalit.ct.ws</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Preços dos Serviços</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Desenvolvimento Web</h3>
+                    <div class="pricing-items">
+                        <div class="pricing-item">
+                            <span class="service-name">Site simples <br>(1 página)</span>
+                            <span class="price">R$ 900 à<br>
+                                R$ 1.100</span>
+                        </div>
+                        <div class="pricing-item">
+                            <span class="service-name">Site múltiplas <br>páginas</span>
+                            <span class="price">R$ 1.000 +
+                                <br> R$400-R$500 /pagina</span>
+                        </div>
+                        <div class="pricing-item">
+                            <span class="service-name">Sites com BD/Pagamento</span>
+                            <span class="price">Orçamento personalizado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <h3>Marketing Digital</h3>
+                    <div class="pricing-items">
+                        <div class="pricing-item">
+                            <span class="service-name">Cadastro Google</span>
+                            <span class="price">R$ 100 - R$ 400</span>
+                        </div>
+                        <div class="pricing-item">
+                            <span class="service-name">Google Ads</span>
+                            <span class="price">R$ 350/mês + taxa</span>
+                        </div>
+                        <div class="pricing-item">
+                            <span class="service-name">Meta Ads</span>
+                            <span class="price">R$ 350/mês + taxa</span>
+                        </div>
+                        <div class="pricing-item highlight">
+                            <span class="service-name">Pacote Completo</span>
+                            <span class="price">R$ 500/mês</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <h3>Hospedagem</h3>
+                    <div class="pricing-items">
+                        <div class="pricing-item">
+                            <span class="service-name">Hospedagem básica</span>
+                            <span class="price">R$ 50 + taxa</span>
+                        </div>
+                        <div class="pricing-item">
+                            <span class="service-name">Taxa de hospedagem</span>
+                            <span class="price">R$ 70 à <br>R$ 200</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+
+
+                    <div class="whatsapp-card">
+                        <div class="whatsapp-content">
+                            <i class="fab fa-whatsapp"></i>
+                            <h4>Contato Rápido via WhatsApp</h4>
+                            <p>Para atendimento imediato, entre em contato pelo WhatsApp</p>
+                            <button class="btn btn-whatsapp" onclick="openWhatsApp()">
+                                <i class="fab fa-whatsapp"></i>
+                                Chamar no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <div class="contact-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <h3>Nome</h3>
+                            <p>Joaquim de Quadros Pereira</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p><a href="tel:5551982536937">(55) 51 98253-6937</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:joaquimdequadrosp@gmail.com">joaquimdequadrosp@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-form">
+                <form action="https://formsubmit.co/joaquimdequadrosp@gmail.com" method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://banco2.ct.ws/obrigado.html">
+                        <h3><i class="fas fa-paper-plane"></i> Envie sua Mensagem</h3>
+                        <br>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Seu email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Seu telefone">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="desenvolvimento">Desenvolvimento de Site</option>
+                                <option value="email-dominio">Email e Domínio</option>
+                                <option value="hospedagem">Hospedagem</option>
+                                <option value="google-ads">Google Ads</option>
+                                <option value="meta-ads">Meta Ads</option>
+                                <option value="cadastro-google">Cadastro Google</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Descreva seu projeto" rows="11"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Joaquim de Quadros Pereira. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+<script>
+    // Mobile menu toggle
+const hamburger = document.querySelector('.hamburger');
+const navMenu = document.querySelector('.nav-menu');
+
+hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+});
+
+// Close mobile menu when clicking on a link
+document.querySelectorAll('.nav-menu a').forEach(n => n.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navMenu.classList.remove('active');
+}));
+
+// Smooth scrolling for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    });
+});
+
+// Function to open websites
+function openSite(url) {
+    window.open(url, '_blank');
+}
+
+// Contact form handling
+
+// Add scroll effect to header
+window.addEventListener('scroll', () => {
+    const header = document.querySelector('.header');
+    if (window.scrollY > 150) {
+        header.style.background = 'rgba(45, 45, 45, 0.95)';
+        header.style.backdropFilter = 'blur(10px)';
+    } else {
+        header.style.background = '#101231b2';
+        header.style.backdropFilter = 'none';
+    }
+});
+
+// Animate elements on scroll
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+        }
+    });
+}, observerOptions);
+
+// Observe all service cards, portfolio items, and pricing cards
+document.addEventListener('DOMContentLoaded', () => {
+    const animatedElements = document.querySelectorAll('.service-card, .portfolio-item, .pricing-card, .contact-item');
+    
+    animatedElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+    });
+});
+
+// Add typing effect to hero title
+function typeWriter(element, text, speed = 100) {
+    let i = 0;
+    element.innerHTML = '';
+    
+    function type() {
+        if (i < text.length) {
+            element.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(type, speed);
+        }
+    }
+    
+    type();
+}
+
+// Initialize typing effect when page loads
+window.addEventListener('load', () => {
+    const heroTitle = document.querySelector('.hero h1');
+    const originalText = heroTitle.textContent;
+    typeWriter(heroTitle, originalText, 80);
+});
+function openWhatsApp() {
+    const phoneNumber = '5551982536937';
+    const message = encodeURIComponent('Olá! Gostaria de saber mais sobre o seu serviço.');
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+    window.open(whatsappUrl, '_blank');
+}
+</script>
+
+</body>
+</html>
